@@ -1,0 +1,2 @@
+# Build-AI-Governance-Skills-with-ISO-IEC-42001-Lead-Implementer
+ISO IEC 42001 Lead Implementer Certification introduces professionals to AI management system implementation based on ISO IEC 42001. Learn AI governance, risk management, policy development, monitoring, compliance, and responsible AI practices with SterlingNext. Build practical knowledge for managing AI systems across organizational environments.
